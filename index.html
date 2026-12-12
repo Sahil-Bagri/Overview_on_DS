@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <title>BSc Data Science Year 3: Listen &amp; Revise</title>
+    <meta
+      name="description"
+      content="Interactive BSc Data Science Year 3 revision guide with text-to-speech, topic notes, search, and practice questions."
+    />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="top">
+      <button class="ib" id="menu" aria-label="Open menu">☰ Menu</button>
+      <div class="t">🎧 BSc Data Science Year 3: Listen &amp; Revise</div>
+      <button class="ib x" id="th">Theme</button
+      ><button class="ib" id="fm">A−</button
+      ><button class="ib" id="fp">A+</button>
+    </div>
+    <div class="main">
+      <nav id="nav"></nav>
+      <div id="c"><div class="wrap" id="w"></div></div>
+    </div>
+    <div class="bar">
+      <button class="m" id="pv" aria-label="Previous">⏮</button
+      ><button class="pb" id="pp" aria-label="Play or pause">▶</button
+      ><button class="m" id="nx" aria-label="Next">⏭</button>
+      <span id="now"
+        >Tap ▶ to listen to this page, or tap any paragraph to start from
+        there.</span
+      >
+      <label
+        >Speed
+        <select id="rt">
+          <option>0.8</option>
+          <option selected>1</option>
+          <option>1.15</option>
+          <option>1.3</option>
+          <option>1.5</option>
+          <option>1.8</option>
+        </select></label
+      >
+      <label
+        >Voice
+        <select id="vc"></select
+      ></label>
+      <label><input type="checkbox" id="ca" /> Read code</label>
+      <label><input type="checkbox" id="qz" /> Hide answers</label>
+      <label><input type="checkbox" id="ct" checked /> Auto-continue</label>
+    </div>
+
+    <script src="js/data.js" defer></script>
+    <script src="js/app.js" defer></script>
+  </body>
+</html>
